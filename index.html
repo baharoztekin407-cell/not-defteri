@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Not Defterim</title>
+
+    <!-- CSS dosyamızı bağlıyoruz -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Yazı tipi -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Renkli üst başlık alanı -->
+    <header class="baslik">
+
+        <div class="baslik-yazi">
+
+            <span class="ust-etiket">✦ KENDİ KÜÇÜK DÜNYAN ✦</span>
+
+            <h1>Not Defterim</h1>
+
+            <p>Fikirlerini, hayallerini ve yapılacaklarını burada biriktir.</p>
+
+        </div>
+
+        <div class="baslik-sus">
+            ✨
+        </div>
+
+    </header>
+
+
+    <!-- Ana içerik alanı -->
+    <main class="ana-kapsayici">
+
+
+        <!-- Üst bilgi alanı -->
+        <section class="ust-bolum">
+
+            <div class="toplam-not">
+
+                <span class="not-ikon">✿</span>
+
+                <div>
+                    <h3>Toplam Not</h3>
+                    <span id="toplamNotSayisi">0</span>
+                </div>
+
+            </div>
+
+
+            <div class="yeni-not-baslik">
+
+                <span class="bolum-etiketi">YENİ BİR SAYFA</span>
+
+                <h2>Yeni Not Oluştur</h2>
+
+                <p>Aklındaki her şeyi özgürce yaz.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Not oluşturma alanı -->
+        <section class="not-olustur">
+
+
+            <div class="not-baslik-alani">
+
+                <label for="notBaslik">✦ Not Başlığı</label>
+
+                <input
+                    type="text"
+                    id="notBaslik"
+                    placeholder="Notuna güzel bir başlık ver..."
+                >
+
+            </div>
+
+
+            <div class="not-icerik-alani">
+
+                <label for="notIcerik">✎ Not İçeriği</label>
+
+                <textarea
+                    id="notIcerik"
+                    placeholder="Aklından geçenleri buraya yaz..."
+                ></textarea>
+
+            </div>
+
+
+            <!-- Yazı biçimlendirme alanı -->
+            <div class="yazi-alani">
+
+                <span>Yazı Biçimi</span>
+
+                <div class="yazi-araclari">
+
+                    <button type="button" id="kalinBtn" title="Kalın">
+                        <strong>Kalın</strong>
+                    </button>
+
+                    <button type="button" id="italikBtn" title="İtalik">
+                        <em>İtalik</em>
+                    </button>
+
+                    <button type="button" id="altiCiziliBtn" title="Altı çizili">
+                        <u>Altı Çizili</u>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Renk ve resim seçimi -->
+            <div class="secenekler">
+
+
+                <div class="renk-alani">
+
+                    <label for="notRengi">🎨 Not Rengi</label>
+
+                    <input
+                        type="color"
+                        id="notRengi"
+                        value="#fff0f5"
+                    >
+
+                </div>
+
+
+                <div class="resim-alani">
+
+                    <label for="notResmi">🖼️ Resim Ekle</label>
+
+                    <input
+                        type="file"
+                        id="notResmi"
+                        accept="image/*"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- Not ekleme butonu -->
+            <div class="buton-alani">
+
+                <button type="button" id="notEkleBtn">
+                    ✚ Notumu Kaydet
+                </button>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- Kayıtlı notlar -->
+        <section class="kayitli-notlar">
+
+
+            <div class="notlar-ust">
+
+                <div class="notlar-baslik">
+
+                    <span class="bolum-etiketi">KÜÇÜK HATIRALARIN</span>
+
+                    <h2>Notlarım <span>♡</span></h2>
+
+                </div>
+
+
+                <!-- Arama alanı -->
+                <div class="arama-alani">
+
+                    <input
+                        type="search"
+                        id="notAra"
+                        placeholder="Notlarımda ara..."
+                    >
+
+                    <button type="button" id="aramaBtn">
+                        🔍
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Notlar JavaScript ile buraya eklenecek -->
+            <div class="not-listesi" id="notListesi">
+
+                <p id="bosNotMesaji">
+                    ✨ Henüz burada bir not yok. İlk notunu oluştur!
+                </p>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+    <!-- Alt bilgi -->
+    <footer class="alt-bilgi">
+
+        <p>♡ Notlarını biriktir, güzel anılarını sakla. ♡</p>
+
+        <span>© 2026 Not Defterim</span>
+
+    </footer>
+
+
+    <!-- JavaScript dosyamızı bağlıyoruz -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
